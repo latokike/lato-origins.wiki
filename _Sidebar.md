@@ -12,7 +12,7 @@
 
 ***
 
-**Powers**
+**Powers (Lato Origins)**
 
 [Antivore](https://github.com/Latokike/lato-origins/wiki/Antivore)
 
