@@ -14,117 +14,116 @@
 
 **Powers**
 
-Antivore
+[Antivore](https://github.com/Latokike/lato-origins/wiki/Antivore)
 
-Arcane Skin
+[Arcane Skin](https://github.com/Latokike/lato-origins/wiki/Arcane-Skin)
 
-Bite Sized
+[Bite Sized](https://github.com/Latokike/lato-origins/wiki/Bite-Sized)
 
-Bombing
+[Bombing](https://github.com/Latokike/lato-origins/wiki/Bombing)
 
-Bubbles (hidden)
+[Bubbles (hidden)](https://github.com/Latokike/lato-origins/wiki/Bubbles)
 
-Built up Dash
+[Built up Dash](https://github.com/Latokike/lato-origins/wiki/Built-up-Dash)
 
-Cloud Invulnerability
+[Cloud Invulnerability](https://github.com/Latokike/lato-origins/wiki/Cloud-Invulnerability)
 
-Cloud Skin
+[Cloud Skin](https://github.com/Latokike/lato-origins/wiki/Cloud-Skin)
 
-Cobblestone Skin
+[Cobblestone Skin](https://github.com/Latokike/lato-origins/wiki/Cobblestone-Skin)
 
-Delicious Kelp
+[Delicious Kelp](https://github.com/Latokike/lato-origins/wiki/Delicious-Kelp)
 
-Gnashing Teeth
+[Gnashing Teeth](https://github.com/Latokike/lato-origins/wiki/Gnashing-Teeth)
 
-Goat Dash
+[Goat Dash](https://github.com/Latokike/lato-origins/wiki/Goat-Dash)
 
-Grass Graze
+[Grass Graze](https://github.com/Latokike/lato-origins/wiki/Grass-Graze)
 
-Habitat Advantage
+[Habitat Advantage](https://github.com/Latokike/lato-origins/wiki/Habitat-Advantage)
 
-Heated Skin
+[Heated Skin](https://github.com/Latokike/lato-origins/wiki/Heated-Skin)
 
-Heavy Body
+[Heavy Body](https://github.com/Latokike/lato-origins/wiki/Heavy-Body)
 
-Homing Missile
+[Homing Missile](https://github.com/Latokike/lato-origins/wiki/Homing-Missile)
 
-Hoofed
+[Hoofed](https://github.com/Latokike/lato-origins/wiki/Hoofed)
 
-Horned
+[Horned](https://github.com/Latokike/lato-origins/wiki/Horned)
 
-Immobile
+[Immobile](https://github.com/Latokike/lato-origins/wiki/Immobile)
 
-Inorganic
+[Inorganic](https://github.com/Latokike/lato-origins/wiki/Inorganic)
 
-Iron Body
+[Iron Body](https://github.com/Latokike/lato-origins/wiki/Iron-Body)
 
-Iron Knowledge
+[Iron Knowledge](https://github.com/Latokike/lato-origins/wiki/Iron-Knowledge)
 
-Lato Blooded
+[Lato Blooded](https://github.com/Latokike/lato-origins/wiki/Lato-Blooded)
 
-Lava Swimming
+[Lava Swimming](https://github.com/Latokike/lato-origins/wiki/Lava-Swimming)
 
-Lava Speed
+[Lava Speed](https://github.com/Latokike/lato-origins/wiki/Lava-Speed)
 
-Lava Torpedo
+[Lava Torpedo](https://github.com/Latokike/lato-origins/wiki/Lava-Torpedo)
 
-Lava Vision (hidden)
+[Lava Vision (hidden)](https://github.com/Latokike/lato-origins/wiki/Lava-Vision)
 
-Lightweight
+[Lightweight](https://github.com/Latokike/lato-origins/wiki/Lightweight)
 
-Mist Arms
+[Mist Arms](https://github.com/Latokike/lato-origins/wiki/Mist-Arms)
 
-Mist Skin
+[Mist Skin](https://github.com/Latokike/lato-origins/wiki/Mist-Skin)
 
-Monstrous Body
+[Monstrous Body](https://github.com/Latokike/lato-origins/wiki/Monstrous-Body)
 
-Native Resources
+[Native Resources](https://github.com/Latokike/lato-origins/wiki/Native-Resources)
 
-Natural Regeneration
+[Natural Regeneration](https://github.com/Latokike/lato-origins/wiki/Natural-Regeneration)
 
-Need for Skylight
+[Need for Skylight](https://github.com/Latokike/lato-origins/wiki/Need-for-Skylight)
 
-Neighbors
+[Neighbors](https://github.com/Latokike/lato-origins/wiki/Neighbors)
 
-Phasing Hands
+[Phasing Hands](https://github.com/Latokike/lato-origins/wiki/Phasing-Hands)
 
-Nuke
+[Nuke](https://github.com/Latokike/lato-origins/wiki/Nuke)
 
-Old Friends
+[Old Friends](https://github.com/Latokike/lato-origins/wiki/Old-Friends)
 
-Perfect Vision
+[Perfect Vision](https://github.com/Latokike/lato-origins/wiki/Perfect-Vision)
 
-Powerful Arms
+[Powerful Arms](https://github.com/Latokike/lato-origins/wiki/Powerful-Arms)
 
-Rage
+[Rage](https://github.com/Latokike/lato-origins/wiki/Rage)
 
-Rideable Creature
+[Rideable Creature](https://github.com/Latokike/lato-origins/wiki/Rideable-Creature)
 
-Sky Swimming
+[Sky Swimming](https://github.com/Latokike/lato-origins/wiki/Sky-Swimming)
 
-Small Appetite
+[Small Appetite](https://github.com/Latokike/lato-origins/wiki/Small-Appetite)
 
-Tough Hide
+[Tough Hide](https://github.com/Latokike/lato-origins/wiki/Tough-Hide)
 
-Translucent Body
+[Translucent Body](https://github.com/Latokike/lato-origins/wiki/Translucent-Body)
 
-Underwater Allies
+[Underwater Allies](https://github.com/Latokike/lato-origins/wiki/Underwater-Allies)
 
-Underwater Home
+[Underwater Home](https://github.com/Latokike/lato-origins/wiki/Underwater-Home)
 
-Village Life
+[Village Life](https://github.com/Latokike/lato-origins/wiki/Village-Life)
 
-Warp
+[Warp](https://github.com/Latokike/lato-origins/wiki/Warp)
 
-Water Torpedo
+[Water Torpedo](https://github.com/Latokike/lato-origins/wiki/Water-Torpedo)
 
-Water Vision
+[Water Vision](https://github.com/Latokike/lato-origins/wiki/Water-Vision)
 
-Water Walking
+[Water Walking](https://github.com/Latokike/lato-origins/wiki/Water-Walking)
 
-Weak Armor (not used)
+[Weak Armor (not used)](https://github.com/Latokike/lato-origins/wiki/Weak-Armor)
 
-Webbed Feet
+[Webbed Feet](https://github.com/Latokike/lato-origins/wiki/Webbed-Feet)
 
 ***
-
