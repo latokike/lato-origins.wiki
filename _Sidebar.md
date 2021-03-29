@@ -12,6 +12,16 @@
 
 ***
 
+**Power Types (Lato Origins)**
+
+[Bone Meal Power](https://github.com/Latokike/lato-origins/wiki/Bone-Meal-Power-Type)
+[Explode Power](https://github.com/Latokike/lato-origins/wiki/Explode-Power-Type)
+[Modify Size Power](https://github.com/Latokike/lato-origins/wiki/Modify-Size-Power-Type)
+[Modify Behavior Power](https://github.com/Latokike/lato-origins/wiki/Modify-Behavior-Power-Type)
+[Spiked Power](https://github.com/Latokike/lato-origins/wiki/Spiked-Power-Type)
+
+***
+
 **Powers (Lato Origins)**
 
 [Antivore](https://github.com/Latokike/lato-origins/wiki/Antivore)
