@@ -7,7 +7,7 @@ Bite sized comes with a lot of negatives, and positives;
 
 * Decreased aggravation range
 * Can fit into tight spaces
-* Immune to sweet berries and some other natural damage sources.
+* Immune to sweet berries and cacti.
 
 **Negatives**
 
