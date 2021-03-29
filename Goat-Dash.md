@@ -1,4 +1,4 @@
 ## **Goat Dash**
 ***
 
-Goat dash allows you to dash, as long as you're not in water.
+Goat dash allows you to move in the direction you're looking extremely quick, as long as you're not in water.
