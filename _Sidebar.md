@@ -2,7 +2,7 @@
 
 ***
 
-Tutorials (Data packs)
+**Tutorials (Data packs)**
 
 [Defining an origin in JSON](https://github.com/apace100/origins-fabric/wiki/Defining-an-origin-in-JSON)
 
