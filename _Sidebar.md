@@ -26,6 +26,38 @@
 
 ***
 
+**Origins (Lato Origins)**
+
+[Astronos](https://github.com/Latokike/lato-origins/wiki/Astronos)
+
+[Axolotl](https://github.com/Latokike/lato-origins/wiki/Axolotl)
+
+[Cobblestone](https://github.com/Latokike/lato-origins/wiki/Cobblestone)
+
+[Daltog](https://github.com/Latokike/lato-origins/wiki/Daltog)
+
+[Dimensional Being](https://github.com/Latokike/lato-origins/wiki/Dimensional-Being)
+
+[Goatlin](https://github.com/Latokike/lato-origins/wiki/Goatlin)
+
+[God](https://github.com/Latokike/lato-origins/wiki/God)
+
+[Iron Golem](https://github.com/Latokike/lato-origins/wiki/Iron-Golem)
+
+[Lato](https://github.com/Latokike/lato-origins/wiki/Lato)
+
+[Lava Sharkian](https://github.com/Latokike/lato-origins/wiki/Lava-Sharkian)
+
+[Nukelian](https://github.com/Latokike/lato-origins/wiki/Nukelian)
+
+[Sharkian](https://github.com/Latokike/lato-origins/wiki/Sharkian)
+
+[Tauros](https://github.com/Latokike/lato-origins/wiki/Tauros)
+
+[Warden](https://github.com/Latokike/lato-origins/wiki/Warden)
+
+***
+
 **Powers (Lato Origins)**
 
 [Antivore](https://github.com/Latokike/lato-origins/wiki/Antivore)
