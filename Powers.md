@@ -43,7 +43,7 @@
 * [Perfect Vision](https://github.com/Latokike/lato-origins/wiki/Perfect-Vision) `latoorigins:perfect_vision`
 * [Powerful Arms](https://github.com/Latokike/lato-origins/wiki/Powerful-Arms) `latoorigins:powerful_arms`
 * [Rage](https://github.com/Latokike/lato-origins/wiki/Rage) `latoorigins:rage`
-* [Rideable Creature](https://github.com/Latokike/lato-origins/wiki/Rideable-Creature) `latoorigins:rideable`
+* [Rideable Creature](https://github.com/Latokike/lato-origins/wiki/Rideable-Creature) `latoorigins:rideable_creature`
 * [Sky Swimming](https://github.com/Latokike/lato-origins/wiki/Sky-Swimming) `latoorigins:sky_swimming`
 * [Small Appetite](https://github.com/Latokike/lato-origins/wiki/Small-Appetite) `latoorigins:small_appetite`
 * [Tough Hide](https://github.com/Latokike/lato-origins/wiki/Tough-Hide) `latoorigins:tough_hide`
