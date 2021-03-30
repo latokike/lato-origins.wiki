@@ -1,7 +1,7 @@
 ## **Astronos Origin**
 ***
 
-
+The Astronos has the ability to swim through air, as if it were water. They are creatures of the clouds.
 
 Powers:
 
