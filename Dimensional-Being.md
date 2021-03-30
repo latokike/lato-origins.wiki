@@ -1,7 +1,7 @@
 ## **Dimensional Being Origin**
 ***
 
-No Info Gathered On This Entity. Error Code: Error Code:
+No Info Gathered On This Entity. Error Code: -871
 
 Powers:
 
