@@ -1,7 +1,7 @@
 ## **Axolotl Origin**
 ***
 
-The Axolotl are little creatures pf the sea, but they are vicious.
+The Axolotl are little creatures of the sea, but they are vicious.
 
 Powers:
 
