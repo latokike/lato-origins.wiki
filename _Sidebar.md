@@ -16,7 +16,7 @@
 
 [Bone Meal Power Type](https://github.com/Latokike/lato-origins/wiki/Bone-Meal-Power-Type)
 
-[Bone Meal Power Type](https://github.com/Latokike/lato-origins/wiki/Custom-Inventory-Power-Type)
+[Custom Inventory Power Type](https://github.com/Latokike/lato-origins/wiki/Custom-Inventory-Power-Type)
 
 [Explode Power Type](https://github.com/Latokike/lato-origins/wiki/Explode-Power-Type)
 
