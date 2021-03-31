@@ -50,7 +50,7 @@
 * [Translucent Body](https://github.com/Latokike/lato-origins/wiki/Translucent-Body) `latoorigins:translucent_body`
 * [Underwater Allies](https://github.com/Latokike/lato-origins/wiki/Underwater-Allies) `latoorigins:underwater_allies`
 * [Underwater Home](https://github.com/Latokike/lato-origins/wiki/Underwater-Home) `latoorigins:underwater_home`
-* [Village Life](https://github.com/Latokike/lato-origins/wiki/Village-Life) `latoorigins:village_life`
+* [Village Life](https://github.com/Latokike/lato-origins/wiki/Village-Life) `latoorigins:village_spawn`
 * [Warp](https://github.com/Latokike/lato-origins/wiki/Warp) `latoorigins:warp`
 * [Water Torpedo](https://github.com/Latokike/lato-origins/wiki/Water-Torpedo) `latoorigins:water_torpedo`
 * [Water Vision](https://github.com/Latokike/lato-origins/wiki/Water-Vision) `latoorigins:water_vision`
