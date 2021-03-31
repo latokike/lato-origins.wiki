@@ -18,6 +18,4 @@ This wiki will provide some useful info on the Lato Origins mod.
 
 [Minecraft Wiki: Creating a data pack](https://minecraft.gamepedia.com/Tutorials/Creating_a_data_pack)
 
-[Video Tutorial on creating custom origins with data packs by CandyCaneCazoo](https://www.youtube.com/watch?v=jId0Fw4w2PQ)
-
 
