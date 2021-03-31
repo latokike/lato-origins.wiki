@@ -12,6 +12,12 @@ This wiki will provide some useful info on the Lato Origins mod.
 
 **Helpful Links:**
 
+[Origins Mod](https://github.com/apace100/origins-fabric)
+
+[Extra Origins Mod](https://github.com/MoriyaShiine/extra-origins)
+
+[Mob Origins Mod](https://github.com/UltrusBot/MobOrigins)
+
 [Example data packs](https://github.com/apace100/origins-example-packs)
 
 [Minecraft Wiki: Data Pack](https://minecraft.gamepedia.com/Data_Pack)
