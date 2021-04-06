@@ -5,6 +5,5 @@ Modify behavior can change the behavior of entities towards people who have the 
 
 Fields:
 
-`behavior`, ENUMVALUE, DEFAULT: `mobBehavior`
-
-`entities`, LIST, DEFAULT: `entity`
+* `behavior`, ENUMVALUE, DEFAULT: `mobBehavior`
+* `entities`, LIST, DEFAULT: `entity`
