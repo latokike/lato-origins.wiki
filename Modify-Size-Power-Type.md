@@ -5,4 +5,4 @@ The modify size power can alter the player who has its' size.
 
 Fields:
 
-`scale`, FLOAT, DEFAULT: `1.0`
+* `scale`, FLOAT, DEFAULT: `1.0`
