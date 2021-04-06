@@ -9,7 +9,7 @@ Fields:
 
 `strength`, FLOAT, DEFAULT: `1.0`
 
-`break_blocks`, BOOLEAN, DEFAULT: 'true'
+`break_blocks`, BOOLEAN, DEFAULT: `true`
 
 `self_damage`, FLOAT, DEFAULT: `20.0`
 
